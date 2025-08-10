@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "error.h": "c",
+        "protocolo.h": "c",
+        "rtas_a_cpu.h": "c",
+        "manejo_de_io.h": "c",
+        "planificador_corto_plazo.h": "c"
+    },
+    "cSpell.words": [
+        "solicitud"
+    ],
+    "C_Cpp.errorSquiggles": "disabled"
+}
